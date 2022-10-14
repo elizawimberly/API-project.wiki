@@ -1,4 +1,4 @@
-### _TEST_ AirBnb Store Shape:
+### AirBnb Store Shape:
 
 ```js
 store = {
