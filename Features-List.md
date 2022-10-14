@@ -7,4 +7,7 @@
 * update an existing spot
 * delete a spot
 
-
+### Reviews
+* create a new review
+* read existing reviews
+* delete a review
