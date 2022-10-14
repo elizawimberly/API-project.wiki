@@ -1,45 +1,46 @@
-`store = {`
-  `session: {`
-    `user: {}`
-  `},`
-  `spots: {`
-    `allSpots: {`
-      `[spotId]: {`
-        `spotData,`
-      `},`
-    `},`
-    `singleSpot: {`
-      `spotData,`
-      `SpotImages: [imagesData],`
-      `Owner: {`
-        `ownerData,`
-      `},`
-    `},`
-  `},`
-  `reviews: {`
-    `// When on a single spot, use the spot slice.`
-    `reviewsBySpot: {`
-      `[reviewId]: {`
-        `reviewData,`
-        `User: {`
-          `userData,`
-        `},`
-        `ReviewImages: [imagesData],`
-      `},`
+### _T_ AirBnb Store Shape:
 
-    `},`
-    `reviewsByUser: {`
-      `[reviewId]: {`
-        `reviewData,`
-        `User: {`
-          `userData,`
-        `},`
-        `Spot: {`
-          `spotData,`
-        `},`
-        `ReviewImages: [imagesData],`
-      `},`
-      `optionalOrderedList: [],`
-    `},`
-  `},`
-  
+```js
+store = {
+  session: {},
+  spots: {
+    allSpots: {
+      [spotId]: {
+        spotData,
+      },
+    },
+    singleSpot: {
+      spotData,
+      SpotImages: [imagesData],
+      Owner: {
+        ownerData,
+      },
+    },
+  },
+  reviewsBySpot: {
+    spot: {
+      [reviewId]: {
+        reviewData,
+        User: {
+          userData,
+        },
+        ReviewImages: [imagesData],
+      },
+      optionalOrderedList: [],
+    },
+   reviewsByUser: {
+      [reviewId]: {
+        reviewData,
+        User: {
+          userData,
+        },
+        Spot: {
+          spotData,
+        },
+        ReviewImages: [imagesData],
+      },
+      optionalOrderedList: [],
+    },
+  },
+};
+```
