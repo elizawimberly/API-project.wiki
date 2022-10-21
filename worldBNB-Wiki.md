@@ -6,8 +6,8 @@
 
 ## Table of Contents:
 
-### - [API Documentation](https://github.com/elizawimberly/API-project/wiki/API-Documentation)
-detailed information about API routes with request and response bodies and error handling
+###* [API Documentation](https://github.com/elizawimberly/API-project/wiki/API-Documentation)
+* detailed information about API routes with request and response bodies and error handling
 
 ### 1. [Database Schema](https://github.com/elizawimberly/API-project/wiki/Database-Schema)
 a visual representation of the database tables and their relationships
