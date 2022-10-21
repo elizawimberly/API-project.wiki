@@ -6,7 +6,7 @@
 
 ## Table of Contents:
 
-### 1. [API Documentation](https://github.com/elizawimberly/API-project/wiki/API-Documentation)
+### * [API Documentation](https://github.com/elizawimberly/API-project/wiki/API-Documentation)
 detailed information about API routes with request and response bodies and error handling
 
 ### 1. [Database Schema](https://github.com/elizawimberly/API-project/wiki/Database-Schema)
