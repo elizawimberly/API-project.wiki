@@ -1,4 +1,5 @@
-### Welcome to the API-airbnb-clone wiki!
+### Welcome to the worldBNB wiki!
+## an airBnB clone by Eliza Wimberly
 
 ### Table of Contents:
 1. [API Documentation](https://github.com/elizawimberly/API-project/wiki/API-Documentation)
