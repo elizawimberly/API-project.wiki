@@ -10,10 +10,10 @@
 * detailed information about API routes with request and response bodies and error handling
 
 ### [Database Schema](https://github.com/elizawimberly/API-project/wiki/Database-Schema)
-a visual representation of the database tables and their relationships
+* a visual representation of the database tables and their relationships
 
 ### [Features List](https://github.com/elizawimberly/API-project/wiki/Features-List)
-all the available crud features in the application
+* all the available crud features in the application
 
 ### [Redux Store Shape](https://github.com/elizawimberly/API-project/wiki/Redux-Store)
-template of the redux store shape with key names
+* template of the redux store shape with key names
