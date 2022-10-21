@@ -2,7 +2,7 @@
 
 ---
 
-## an airBnB clone by Eliza Wimberly
+## An airBnB clone by Eliza Wimberly
 
 ## Table of Contents:
 
